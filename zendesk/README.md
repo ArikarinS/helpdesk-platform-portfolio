@@ -1,21 +1,34 @@
 # Zendesk Learning Track
 
-This directory documents hands-on Zendesk learning and practical support-operations exercises.
+This directory documents the user's guided Zendesk learning and practical support-operations exercises.
 
-## Learning status
-| Area | Status |
-|---|---|
-| Ticket fundamentals and agent workspace | Studied / practised |
-| Ticket creation and field management | Practised |
-| Views and ticket organisation | Studied / practised |
-| Triggers, automations and macros | Studied; trigger design exercise completed |
-| SLA management | Practised and validated |
-| Reporting and analytics | Upcoming |
-| Help Center and knowledge base | Upcoming |
-| Omnichannel support and Agent Workspace | Upcoming |
-| Administration, QA and final assessment | Upcoming |
+## Curriculum progress
 
-## Completed practical case study
-- [Module 2.8 — SLA Management](module-2.8-sla-management/)
+| Module | Topic | Learning / practical status |
+|---|---|---|
+| 2.1 | Explore the Agent Workspace | Completed |
+| 2.2 | Create Your First Ticket | Completed; created a simulated ETH deposit ticket |
+| 2.3 | Managing Zendesk Tickets | Completed; practical exercise and assessment 4/4 |
+| 2.4 | Agent Assignment & Group Management | Completed; practical exercise and assessment 4/4 |
+| 2.5 | Views and Ticket Queues | Completed; practical exercise and assessment 4/4 |
+| 2.6 | Macros and Canned Responses | Assessment 4/4; practical configuration partially completed because some response/security options were unavailable |
+| 2.7 | Triggers and Automations | Assessment 4/4; trigger design and exploration completed; designed trigger was not activated/deployed |
+| 2.8 | SLA Management | Completed; custom policy configured and successfully validated on a new test ticket |
+| 2.9 | Reporting and Analytics | Upcoming |
+| 2.10 | Help Center and Knowledge Base | Upcoming |
+| 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
+| 2.12 | Administration, QA and Final Assessment | Upcoming |
 
-Document each module's objective, concepts, configuration, validation method, observed result, limitations and follow-up work. Do not describe a designed workflow as deployed unless it was actually configured and tested.
+## Module documentation
+
+- [2.1 — Explore the Agent Workspace](module-2.1-agent-workspace/README.md)
+- [2.2 — Create Your First Ticket](module-2.2-create-first-ticket/README.md)
+- [2.3 — Managing Zendesk Tickets](module-2.3-ticket-management/README.md)
+- [2.4 — Agent Assignment & Group Management](module-2.4-assignment-groups/README.md)
+- [2.5 — Views and Ticket Queues](module-2.5-views-ticket-queues/README.md)
+- [2.6 — Macros and Canned Responses](module-2.6-macros-canned-responses/README.md)
+- [2.7 — Triggers and Automations](module-2.7-triggers-automations/README.md)
+- [2.8 — SLA Management](module-2.8-sla-management/README.md)
+
+## Documentation standard
+For each module, record the objective, concepts, configuration actually performed, validation method, observed result, limitations and follow-up work. Distinguish between a completed assessment, a partially completed practical, a designed workflow and a deployed configuration.
