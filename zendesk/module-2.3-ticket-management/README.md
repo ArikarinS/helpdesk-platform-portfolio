@@ -14,4 +14,15 @@ Practise common ticket updates and communication actions.
 Demonstrated the distinction between internal agent communication and customer-facing replies, and practised updating an existing ticket.
 
 ## Assessment
-**4/4 correct.**
+
+**Score:** 4/4.
+
+**Evidence label:** Reconstructed concept summary from recovered assessment records; not a verbatim transcript. Original wording and answer choices were not retained.
+
+The four recorded concepts were:
+1. Use an internal note for findings intended only for colleagues.
+2. Use Pending while waiting for a customer response.
+3. Investigate wallet synchronisation or token-display issues when reported.
+4. Solved indicates that the ticket has been resolved.
+
+**Concepts demonstrated:** communication visibility, ticket-status selection and issue triage.
