@@ -1,23 +1,39 @@
 # Helpdesk Platform Portfolio
 
-A practical learning portfolio documenting hands-on study of customer support and service-management platforms. The repository records configurations, workflow exercises, troubleshooting notes, assessments, and lessons learned.
+A practical learning portfolio documenting hands-on study of customer support and service-management platforms. It records configurations, workflow exercises, troubleshooting, assessments and lessons learned.
 
 ## Purpose
-Demonstrate applied understanding of helpdesk operations and support-platform administration through documented practice rather than course completion claims alone.
-
-## Learning approach
-Each lab records its objective, context, configuration, validation, evidence and lessons learned.
+Demonstrate applied understanding of helpdesk operations and support-platform administration through documented practice, not course-completion claims alone.
 
 ## Platform learning tracks
 | Platform | Status | Scope |
 |---|---|---|
-| Zendesk | In progress | Ticket management, business rules, SLA policies, reporting, Help Center, omnichannel workflows and administration |
+| Zendesk | In progress | Agent workspace, ticket operations, views, macros, triggers, automations, SLAs, reporting, Help Center, omnichannel and administration |
 | Freshdesk | Planned | Ticket lifecycle, routing, automation, knowledge base and reporting |
 | Intercom | Planned | Inbox, conversations, workflows, customer messaging and automation |
 | Jira Service Management | Planned | Requests, incidents, queues, SLAs and engineering handoffs |
 
-## Zendesk progress
-The Zendesk learning track has covered ticket operations, views, business rules, triggers, automations and SLA management. The SLA lab is documented in [zendesk/module-2.8-sla-management](zendesk/module-2.8-sla-management/).
+## Zendesk curriculum roadmap
+
+The first seven modules are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test.
+
+| Module | Topic | Status |
+|---|---|---|
+| [2.1](zendesk/module-2.1-agent-workspace/README.md) | Explore the Agent Workspace | Completed |
+| [2.2](zendesk/module-2.2-create-first-ticket/README.md) | Create Your First Ticket | Completed; practical ticket created |
+| [2.3](zendesk/module-2.3-ticket-management/README.md) | Managing Zendesk Tickets | Completed; practical exercise and assessment 4/4 |
+| [2.4](zendesk/module-2.4-assignment-groups/README.md) | Agent Assignment & Group Management | Completed; practical exercise and assessment 4/4 |
+| [2.5](zendesk/module-2.5-views-ticket-queues/README.md) | Views and Ticket Queues | Completed; practical exercise and assessment 4/4 |
+| [2.6](zendesk/module-2.6-macros-canned-responses/README.md) | Macros and Canned Responses | Learning and assessment completed (4/4); practical configuration partially completed |
+| [2.7](zendesk/module-2.7-triggers-automations/README.md) | Triggers and Automations | Completed; assessment 4/4; trigger exercise designed and explored, not deployed |
+| [2.8](zendesk/module-2.8-sla-management/README.md) | SLA Management | Completed; custom policy configured and validated on a new test ticket |
+| 2.9 | Reporting and Analytics | Upcoming |
+| 2.10 | Help Center and Knowledge Base | Upcoming |
+| 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
+| 2.12 | Administration, QA and Final Assessment | Upcoming |
+
+## How practical work is documented
+Each module records the objective, concepts, actual configuration, validation method, observed result, limitations and lessons learned. A designed workflow is not described as deployed unless it was actually configured and tested.
 
 ## Repository structure
 ```text
@@ -25,11 +41,14 @@ The Zendesk learning track has covered ticket operations, views, business rules,
 ├── README.md
 ├── zendesk/
 │   ├── README.md
+│   ├── module-2.1-agent-workspace/
+│   ├── module-2.2-create-first-ticket/
+│   ├── module-2.3-ticket-management/
+│   ├── module-2.4-assignment-groups/
+│   ├── module-2.5-views-ticket-queues/
+│   ├── module-2.6-macros-canned-responses/
+│   ├── module-2.7-triggers-automations/
 │   └── module-2.8-sla-management/
-│       ├── README.md
-│       ├── sla-policy-configuration.md
-│       ├── sla-test-case.md
-│       └── lessons-learned.md
 ├── freshdesk/
 ├── intercom/
 ├── jira-service-management/
@@ -37,13 +56,12 @@ The Zendesk learning track has covered ticket operations, views, business rules,
 ```
 
 ## Evidence and accuracy
-- All customer, ticket and transaction details used in exercises are fictional.
-- Configurations are described as completed only where they were actually performed and validated.
-- Review screenshots for personal information and sensitive data before publication.
-- Training exercises do not imply production deployment or vendor certification.
+- All customer, ticket and transaction details in labs are fictional training examples.
+- Screenshots must be reviewed for personal information and sensitive data before publication.
+- Training exercises do not imply production deployment, vendor certification or paid professional accreditation.
 
 ## Current milestone
-**Zendesk Module 2.8 — SLA Management:** Custom policy created and successfully applied to a newly created matching test ticket.
+**Zendesk Module 2.8 — SLA Management:** The custom policy **Crypto Support - High Priority SLA** was applied to a newly created matching test ticket. The ticket Events confirmed the policy name.
 
 ## Next steps
 Continue Zendesk with reporting and analytics, Help Center and knowledge management, omnichannel support, and final administration and QA assessment.
