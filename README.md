@@ -32,6 +32,21 @@ The first seven modules are completed learning milestones, with practical comple
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
+## Assessment record
+
+Five completed knowledge checks are recorded for Modules 2.3–2.7, each with a score of **4/4**. The repository distinguishes retained assessment detail from reconstructed summaries:
+
+| Module | Recorded result | Available question-level detail |
+|---|---:|---|
+| 2.3 — Ticket Management | 4/4 | Recovered concept summary; not verbatim wording |
+| 2.4 — Assignment & Groups | 4/4 | Recovered concept summary; not verbatim wording |
+| 2.5 — Views & Queues | 4/4 | Topic coverage only; original questions unavailable |
+| 2.6 — Macros | 4/4 | Score recorded; original questions and answers unavailable |
+| 2.7 — Triggers & Automations | 4/4 | Score recorded; exact questions and answers unavailable |
+| 2.8 — SLA Management | No score claimed | Practical policy-application validation documented |
+
+For Modules 2.3 and 2.4, the assessment notes are reconstructed from retained concept-level records and are explicitly not verbatim transcripts. For Modules 2.5–2.7, missing questions or answers have not been invented. See the [interactive assessment record](#assessment-record) and individual module notes.
+
 ## How practical work is documented
 Each module records the objective, concepts, actual configuration, validation method, observed result, limitations and lessons learned. A designed workflow is not described as deployed unless it was actually configured and tested.
 
