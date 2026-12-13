@@ -12,4 +12,15 @@ Explored Zendesk Views and ticket filtering to identify and organise tickets by 
 Practised using views to help agents prioritise and manage their ticket workload.
 
 ## Assessment
-**4/4 correct.**
+
+**Score:** 4/4.
+
+**Evidence label:** Recorded topic coverage only. Original wording, answer choices and selected responses were not preserved.
+
+Retained assessment topics:
+- Purpose of Views.
+- Use of ALL conditions in view criteria.
+- Identifying unassigned tickets.
+- Distinguishing Views from ticket statuses.
+
+These are topic summaries, not recreated quiz questions.
