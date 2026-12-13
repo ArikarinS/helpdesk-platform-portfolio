@@ -19,6 +19,17 @@ This directory documents the user's guided Zendesk learning and practical suppor
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
+## Assessment record and evidence quality
+
+The recorded 4/4 assessments are Modules 2.3–2.7. The retained detail differs by module:
+
+- **2.3 and 2.4:** concept-level summaries recovered from prior assessment records; not verbatim questions or choices.
+- **2.5:** topic coverage retained, but original question wording and answer choices are unavailable.
+- **2.6 and 2.7:** scores retained; original questions, choices and answer-level feedback are unavailable.
+- **2.8:** practical SLA policy application was validated; no assessment score is claimed.
+
+This distinction is intentional. Missing quiz content is not recreated as if it were the original assessment.
+
 ## Module documentation
 
 - [2.1 — Explore the Agent Workspace](module-2.1-agent-workspace/README.md)
