@@ -1,4 +1,21 @@
-# Helpdesk Platform Portfolio
+<div align="center">
+
+# HELP DESK OPERATIONS LAB
+
+**SUPPORT SYSTEMS PORTFOLIO**
+
+[![Zendesk](https://img.shields.io/badge/Platform-Zendesk-17494D?style=flat-square)](https://www.zendesk.com/)
+![Learning](https://img.shields.io/badge/Track-In%20Progress-2563EB?style=flat-square)
+![Modules](https://img.shields.io/badge/Modules-8%2F12-0F766E?style=flat-square)
+![Assessments](https://img.shields.io/badge/Assessments-5%20%7C%204%2F4-15803D?style=flat-square)
+
+**From ticket handling to support operations.**
+
+[Explore the website source](index.html) · [Browse Zendesk labs](zendesk/README.md) · [Assessment record](#assessment-record)
+
+</div>
+
+---
 
 A practical learning portfolio documenting hands-on study of customer support and service-management platforms. It records configurations, workflow exercises, troubleshooting, assessments and lessons learned.
 
@@ -15,7 +32,7 @@ Demonstrate applied understanding of helpdesk operations and support-platform ad
 
 ## Zendesk curriculum roadmap
 
-The first seven modules are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test.
+Eight modules (2.1–2.8) are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test.
 
 | Module | Topic | Status |
 |---|---|---|
@@ -45,7 +62,13 @@ Five completed knowledge checks are recorded for Modules 2.3–2.7, each with a 
 | 2.7 — Triggers & Automations | 4/4 | Score recorded; exact questions and answers unavailable |
 | 2.8 — SLA Management | No score claimed | Practical policy-application validation documented |
 
-For Modules 2.3 and 2.4, the assessment notes are reconstructed from retained concept-level records and are explicitly not verbatim transcripts. For Modules 2.5–2.7, missing questions or answers have not been invented. See the [interactive assessment record](#assessment-record) and individual module notes.
+For Modules 2.3 and 2.4, the assessment notes are reconstructed from retained concept-level records and are explicitly not verbatim transcripts. For Modules 2.5–2.7, missing questions or answers have not been invented. See the [assessment record on the portfolio website](index.html#assessments) and individual module notes.
+
+## Featured practical validation
+
+**Custom SLA policy:** `Crypto Support - High Priority SLA`
+
+A new matching test ticket was created with High priority and the Support group. The ticket Events confirmed that the custom policy was applied. This verifies policy application, not that all configured SLA targets were subsequently met or breached.
 
 ## How practical work is documented
 Each module records the objective, concepts, actual configuration, validation method, observed result, limitations and lessons learned. A designed workflow is not described as deployed unless it was actually configured and tested.
