@@ -20,7 +20,10 @@ Proposed actions:
 - Tags: `security_issue`, `security_escalation`
 
 ## Assessment
-**4/4 correct.**
+
+**Score:** 4/4.
+
+**Evidence label:** Score recorded; exact questions, answer choices and selected answers were not preserved. Related learning context included the distinction between Trigger, Automation and Macro, alongside the suspicious-activity escalation design. This context is not presented as a verbatim quiz transcript.
 
 ## Learning outcome and limitation
 Completed trigger exploration and the assessment, and developed a trigger design for security-related escalation. The trigger was not activated or deployed, so this is documented as a design exercise rather than a live automation.
