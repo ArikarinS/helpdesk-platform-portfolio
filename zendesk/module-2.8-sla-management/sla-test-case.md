@@ -54,3 +54,13 @@ The successful event confirms policy application. It does not, by itself, prove 
 
 ## Data handling
 The requester name and transaction scenario are training examples. No real transaction hash, wallet address, seed phrase, account identifier or customer record is included.
+
+## Priority-change validation
+The same training ticket was also checked after changing its priority:
+
+- With priority set to **Normal**, the ticket view displayed Normal and the SLA indicator was green.
+- After changing priority to **High** and submitting the ticket as Pending, the view displayed High and the SLA indicator was red.
+
+This demonstrates that the ticket's priority affects which priority-specific SLA target is displayed. The color and remaining-time indicator are observations from the training account at the time of capture; they are not proof of a general SLA breach calculation in every scenario.
+
+Evidence: [Normal priority view](screenshots/SLA-06_Normal-Priority-Ticket-View.png) · [High priority view](screenshots/SLA-07_High-Priority-Ticket-View.png) · [Ticket SLA timer](screenshots/SLA-05_SLA-Timer-High-Priority-Ticket.png)
