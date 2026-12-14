@@ -30,3 +30,17 @@ This confirms that the custom policy was applied to the test ticket.
 
 ## Scope and limitations
 This was a guided training exercise in a Zendesk account. The scenario used fictional ticket content. The documented targets are training values, not recommended universal targets or contractual commitments. This case study does not claim a production rollout or formal Zendesk certification.
+
+## Screenshot evidence
+Screenshots are stored in [screenshots/](screenshots/):
+
+| File | Evidence |
+|---|---|
+| [SLA-01_Policy-List.png](screenshots/SLA-01_Policy-List.png) | Saved custom policy appears in the SLA policy list. |
+| [SLA-02_Policy-Conditions.png](screenshots/SLA-02_Policy-Conditions.png) | Policy condition: Ticket Group is Support. |
+| [SLA-03_First-Reply-and-Update-Targets.png](screenshots/SLA-03_First-Reply-and-Update-Targets.png) | First-reply and periodic-update targets by priority. |
+| [SLA-04_Total-Resolution-Targets.png](screenshots/SLA-04_Total-Resolution-Targets.png) | Total-resolution targets by priority. |
+| [SLA-05_SLA-Timer-High-Priority-Ticket.png](screenshots/SLA-05_SLA-Timer-High-Priority-Ticket.png) | SLA timer state on the high-priority test ticket. |
+| [SLA-06_Normal-Priority-Ticket-View.png](screenshots/SLA-06_Normal-Priority-Ticket-View.png) | Ticket appears as Normal in the view, with a green SLA indicator. |
+| [SLA-07_High-Priority-Ticket-View.png](screenshots/SLA-07_High-Priority-Ticket-View.png) | After changing priority to High and submitting, the view shows High and the SLA indicator is red. |
+
