@@ -1,6 +1,6 @@
 # Module 2.10 — Help Center & Knowledge Management
 
-**Status:** In progress — lessons completed through 2.10.7  
+**Status:** Completed — final consolidation assessment passed 4/4  
 **Platform:** Zendesk Help Center / Knowledge Base  
 **Project area:** `zendesk/module-2.10-knowledge-management/`
 
@@ -84,8 +84,13 @@ Comments remain enabled; no change to the setting was made.
 | 2.10.5 | Article permissions and visibility | Completed |
 | 2.10.6 | Search, discoverability and organisation | Completed |
 | 2.10.7 | Knowledge Base maintenance | Completed |
+| Final consolidation check | Four-question knowledge management assessment | Passed — 4/4 |
 
-The exact title and scope of any remaining 2.10 lesson(s) have not yet been recorded here. Do not infer the remaining curriculum from this progress table.
+### Final consolidation assessment
+
+A four-question knowledge check covering information architecture, article permissions, wallet-security guidance and maintenance practices was completed with a score of **4/4**. This was a consolidation assessment for the completed learning work, not a claim that Zendesk's official curriculum labels it as lesson 2.10.8.
+
+**Module 2.10 learning-track status: Completed.**
 
 ## Evidence
 
