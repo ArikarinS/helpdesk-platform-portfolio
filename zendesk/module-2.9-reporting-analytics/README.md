@@ -1,6 +1,6 @@
 # Module 2.9 — Reporting and Analytics
 
-**Status:** In progress  
+**Status:** Practical exercise set completed  
 **Platform:** Zendesk Explore  
 **Dataset used:** Support: Tickets [default]
 
@@ -32,15 +32,9 @@ These are the values visible at the time of the exercise, not a permanent operat
 
 ### Completion evidence
 - Report was renamed and saved in Zendesk Explore.
-- Both evidence screenshots are committed in this module's `screenshots/` directory:
+- Evidence screenshots are committed in this module's `screenshots/` directory:
   - [RA-01 — Report Builder Configuration](screenshots/RA-01_Report-Builder-Configuration.png)
   - [RA-02 — Ticket Volume Results](screenshots/RA-02_Ticket-Volume-Results.png)
-
-### Learning notes
-- A metric defines what is measured; a row attribute groups the result.
-- A date filter limits the reporting population.
-- The Support: Tickets dataset reports ticket-level information; it should not be confused with the Updates history dataset.
-- A successful report run and save validates this exercise only. It does not mean Module 2.9 is complete.
 
 ## Practical exercise 2 — Ticket volume trend by date
 
@@ -62,11 +56,6 @@ The report was run and saved successfully. The displayed result showed 2 tickets
 
 This is a small trial-account dataset. It demonstrates how to configure a time-based trend; it does not establish a meaningful trend or performance conclusion.
 
-### Learning notes
-- A date attribute placed in the trend/time axis groups a metric over time.
-- A line chart is useful for viewing changes across dates, but sparse data can produce a misleadingly simple line.
-- The report's date filter controls the reporting window; the visible chart points reflect the records available in the dataset.
-
 ## Practical exercise 3 — Tickets by assignee
 
 ### Objective
@@ -87,13 +76,43 @@ The report was run and saved successfully. The visible result showed **Sameeya R
 
 This is the current trial-account sample and should not be treated as a measure of individual productivity or a production KPI.
 
-### Learning notes
-- Assignee name is an attribute used to group ticket counts by agent.
-- The metric remains Tickets — Count; the row attribute changes the breakdown.
-- The creation-date filter keeps the report aligned to the stated 30-day reporting window.
+### Evidence
+- [RA-05 — Tickets by Assignee Report Setup](screenshots/RA-05_Tickets-by-Assignee-Report-Setup.png)
+- [RA-06 — Tickets by Assignee Results](screenshots/RA-06_Tickets-by-Assignee-Results.png)
 
-## Remaining work
-Continue with additional reporting exercises, including group performance and any further time or agent metrics available in the trial. Record only fields and reports that are actually accessible in this Zendesk account.
+## Practical exercise 4 — Ticket volume by group
+
+### Objective
+Count tickets by support group for the last 30 days.
+
+### Report configuration
+| Setting | Configuration |
+|---|---|
+| Report title | Tickets by Group – Last 30 Days |
+| Dataset | Support: Tickets [default] |
+| Metric | Tickets — Count |
+| Rows | Ticket group |
+| Filter | Ticket created — Last 30 days |
+| Visualization | Table |
+
+### Validation result
+The report was run and saved successfully. The visible result showed **Support — 4 tickets**.
+
+The screenshot supplied during the exercise confirmed the saved report title, metric, row attribute, date filter and result.
+
+## Learning outcomes
+
+- Select an appropriate metric to count tickets.
+- Use ticket attributes to group results by status, date, assignee and group.
+- Apply a creation-date filter to define a reporting window.
+- Choose a table for categorical breakdowns and a line chart for time-based trends.
+- Run, validate, rename and save reports in Zendesk Explore.
+- Interpret small trial-account datasets cautiously.
 
 ## Accuracy and privacy
-This is a training environment. Counts are point-in-time observations. Review screenshots for customer or account data before making the repository public.
+
+All counts are point-in-time observations from the training account. They are not production KPIs and should not be used to infer agent productivity or service quality. Review screenshots for customer or account data before making the repository public.
+
+## Module status
+
+The four practical exercises in this Module 2.9 sequence are complete. Any additional course assessment or lesson should be recorded separately if it appears in the user's curriculum.
