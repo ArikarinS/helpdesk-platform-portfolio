@@ -63,5 +63,39 @@ The trial dataset contains very few visible records. This exercise validates dat
 ### Validation
 The report was renamed, run with the last-30-days creation-date filter, and saved in Zendesk Explore.
 
+### Evidence
+- [RA-05 — Report Setup](screenshots/RA-05_Tickets-by-Assignee-Report-Setup.png)
+- [RA-06 — Results](screenshots/RA-06_Tickets-by-Assignee-Results.png)
+
 ### Interpretation and limitations
 This is a point-in-time result from the trial account. It demonstrates grouping ticket volume by assignee; it is not a measure of agent productivity, quality, or comparative performance.
+
+## Exercise 4: Ticket Volume by Group
+
+**Report:** Tickets by Group – Last 30 Days  
+**Dataset:** Support: Tickets [default]
+
+### Configuration
+- Metric: Tickets — Count
+- Rows: Ticket group
+- Filter: Ticket created — Last 30 days
+- Visualization: Table
+
+### Observed output
+- Support: 4 tickets
+
+### Validation
+The report was run, renamed and saved in Zendesk Explore. The user's final screenshot confirmed the saved report title, Tickets — Count metric, Ticket group row attribute, Last 30 days creation-date filter and Support result.
+
+### Interpretation and limitations
+This demonstrates grouping ticket volume by support group. The sample contains only one visible group and four tickets, so it is not a meaningful basis for comparing team performance or setting operational targets.
+
+## Module 2.9 completion
+
+All four practical exercises in the current Module 2.9 sequence have been completed and saved in Zendesk Explore:
+1. Ticket Volume by Status
+2. Ticket Volume by Date
+3. Tickets by Assignee
+4. Ticket Volume by Group
+
+The reports demonstrate metric selection, attribute-based grouping, date filtering, table and line-chart visualisation, and report saving. Results are training-account snapshots, not production KPIs.
