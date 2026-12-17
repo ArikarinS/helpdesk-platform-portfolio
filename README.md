@@ -32,7 +32,7 @@ Demonstrate applied understanding of helpdesk operations and support-platform ad
 
 ## Zendesk curriculum roadmap
 
-Eight modules (2.1–2.8) are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test.
+Nine modules (2.1–2.8 and 2.10) are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test; Module 2.10 has a published knowledge-base article and a 4/4 consolidation assessment.
 
 | Module | Topic | Status |
 |---|---|---|
@@ -44,8 +44,8 @@ Eight modules (2.1–2.8) are completed learning milestones, with practical comp
 | [2.6](zendesk/module-2.6-macros-canned-responses/README.md) | Macros and Canned Responses | Learning and assessment completed (4/4); practical configuration partially completed |
 | [2.7](zendesk/module-2.7-triggers-automations/README.md) | Triggers and Automations | Completed; assessment 4/4; trigger exercise designed and explored, not deployed |
 | [2.8](zendesk/module-2.8-sla-management/README.md) | SLA Management | Completed; custom policy configured and validated on a new test ticket |
-| 2.9 | Reporting and Analytics | Upcoming |
-| 2.10 | Help Center and Knowledge Base | Upcoming |
+| 2.9 | Reporting and Analytics | Next; Zendesk Explore available |
+| [2.10](zendesk/module-2.10-knowledge-management/README.md) | Help Center and Knowledge Base | Completed; final consolidation assessment 4/4 |
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
@@ -99,7 +99,7 @@ Each module records the objective, concepts, actual configuration, validation me
 - Training exercises do not imply production deployment, vendor certification or paid professional accreditation.
 
 ## Current milestone
-**Zendesk Module 2.8 — SLA Management:** The custom policy **Crypto Support - High Priority SLA** was applied to a newly created matching test ticket. The ticket Events confirmed the policy name.
+**Latest completed milestone — Zendesk Module 2.10:** Built a public crypto-wallet knowledge base with article permissions, HTML-based expandable FAQs, search validation and a maintenance routine. Final consolidation assessment: **4/4**.
 
 ## Next steps
-Continue Zendesk with reporting and analytics, Help Center and knowledge management, omnichannel support, and final administration and QA assessment.
+Continue Zendesk with Module 2.9 — Reporting and Analytics, followed by omnichannel support and final administration and QA assessment.
