@@ -14,8 +14,8 @@ This directory documents the user's guided Zendesk learning and practical suppor
 | 2.6 | Macros and Canned Responses | Assessment 4/4; practical configuration partially completed because some response/security options were unavailable |
 | 2.7 | Triggers and Automations | Assessment 4/4; trigger design and exploration completed; designed trigger was not activated/deployed |
 | 2.8 | SLA Management | Completed; custom policy configured and successfully validated on a new test ticket |
-| 2.9 | Reporting and Analytics | Upcoming |
-| 2.10 | Help Center and Knowledge Base | Upcoming |
+| 2.9 | Reporting and Analytics | Deferred temporarily while Zendesk Explore provisioning completes |
+| 2.10 | Help Center and Knowledge Base | In progress; knowledge base structure and first article draft prepared |
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
@@ -40,6 +40,7 @@ This distinction is intentional. Missing quiz content is not recreated as if it 
 - [2.6 — Macros and Canned Responses](module-2.6-macros-canned-responses/README.md)
 - [2.7 — Triggers and Automations](module-2.7-triggers-automations/README.md)
 - [2.8 — SLA Management](module-2.8-sla-management/README.md)
+- [2.10 — Help Center and Knowledge Management](module-2.10-knowledge-management/README.md)
 
 ## Documentation standard
 For each module, record the objective, concepts, configuration actually performed, validation method, observed result, limitations and follow-up work. Distinguish between a completed assessment, a partially completed practical, a designed workflow and a deployed configuration.
