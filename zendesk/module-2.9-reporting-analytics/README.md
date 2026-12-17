@@ -1,0 +1,49 @@
+# Module 2.9 — Reporting and Analytics
+
+**Status:** In progress  
+**Platform:** Zendesk Explore  
+**Dataset used:** Support: Tickets [default]
+
+## Practical exercise 1 — Ticket volume by status
+
+### Objective
+Build, run and save a basic report that counts tickets by current status over a defined creation-date window.
+
+### Report configuration
+| Setting | Configuration |
+|---|---|
+| Report title | Ticket Volume by Status – Last 30 Days |
+| Dataset | Support: Tickets [default] |
+| Metric | Tickets — Count |
+| Rows | Ticket status |
+| Filter | Ticket created — Last 30 days |
+| Visualization | Table |
+
+### Validation result
+The report was run successfully and returned:
+
+| Ticket status | Tickets |
+|---|---:|
+| Open | 2 |
+| Pending | 2 |
+| **Total** | **4** |
+
+These are the values visible at the time of the exercise, not a permanent operational baseline.
+
+### Completion evidence
+- Report was renamed and saved in Zendesk Explore.
+- Configuration and output screenshots were recovered from the conversation as:
+  - `RA-01_Report-Builder-Configuration.png`
+  - `RA-02_Ticket-Volume-Results.png`
+
+### Learning notes
+- A metric defines what is measured; a row attribute groups the result.
+- A date filter limits the reporting population.
+- The Support: Tickets dataset reports ticket-level information; it should not be confused with the Updates history dataset.
+- A successful report run and save validates this exercise only. It does not mean Module 2.9 is complete.
+
+## Remaining work
+Continue with additional reporting exercises, including time-based ticket trends and agent/group performance where available in the trial. Record only fields and reports that are actually accessible in this Zendesk account.
+
+## Accuracy and privacy
+This is a training environment. Counts are point-in-time observations. Review screenshots for customer or account data before making the repository public.
