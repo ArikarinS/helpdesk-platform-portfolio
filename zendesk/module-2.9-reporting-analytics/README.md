@@ -47,3 +47,30 @@ Continue with additional reporting exercises, including time-based ticket trends
 
 ## Accuracy and privacy
 This is a training environment. Counts are point-in-time observations. Review screenshots for customer or account data before making the repository public.
+
+
+## Practical exercise 2 — Ticket volume trend by date
+
+### Objective
+Visualise ticket creation volume over time using a date attribute and a line chart.
+
+### Report configuration
+| Setting | Configuration |
+|---|---|
+| Report title | Ticket Volume by Date – Last 30 Days |
+| Dataset | Support: Tickets [default] |
+| Metric | Tickets — Count |
+| Trend by | Ticket created — Date |
+| Filter | Ticket created — Last 30 days |
+| Visualization | Line |
+
+### Validation result
+The report was run and saved successfully. The displayed result showed 2 tickets at each of the two dates visible in the chart: 2026-12-06 and 2026-12-14. The line was flat at 2 across the displayed interval.
+
+This is a small trial-account dataset. It demonstrates how to configure a time-based trend; it does not establish a meaningful trend or performance conclusion.
+
+### Learning notes
+- A date attribute placed in the trend/time axis groups a metric over time.
+- A line chart is useful for viewing changes across dates, but sparse data can produce a misleadingly simple line.
+- The report's date filter controls the reporting window; the visible chart points reflect the records available in the dataset.
+
