@@ -44,7 +44,7 @@ Nine modules (2.1–2.8 and 2.10) are completed learning milestones, with practi
 | [2.6](zendesk/module-2.6-macros-canned-responses/README.md) | Macros and Canned Responses | Learning and assessment completed (4/4); practical configuration partially completed |
 | [2.7](zendesk/module-2.7-triggers-automations/README.md) | Triggers and Automations | Completed; assessment 4/4; trigger exercise designed and explored, not deployed |
 | [2.8](zendesk/module-2.8-sla-management/README.md) | SLA Management | Completed; custom policy configured and validated on a new test ticket |
-| 2.9 | Reporting and Analytics | In progress; first custom ticket-status report saved in Zendesk Explore |
+| [2.9](zendesk/module-2.9-reporting-analytics/README.md) | Reporting and Analytics | In progress; first custom ticket-status report documented |
 | [2.10](zendesk/module-2.10-knowledge-management/README.md) | Help Center and Knowledge Base | Completed; final consolidation assessment 4/4 |
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
@@ -72,7 +72,7 @@ A new matching test ticket was created with High priority and the Support group.
 
 ## Latest Module 2.9 reporting exercise
 
-Created and saved a custom Zendesk Explore report, **Ticket Volume by Status – Last 30 Days**, using the Support: Tickets dataset, Tickets — Count metric, Ticket status rows and a Last 30 days ticket-created filter. The validation output showed 2 Open and 2 Pending tickets (4 total) at the time of the run. This is the first practical exercise in Module 2.9; the module remains in progress.
+Created and saved a custom Zendesk Explore report, **Ticket Volume by Status – Last 30 Days**, using the Support: Tickets dataset, Tickets — Count metric, Ticket status rows and a Last 30 days ticket-created filter. The validation output showed 2 Open and 2 Pending tickets (4 total) at the time of the run. Configuration, results and learning notes are documented in the [Module 2.9 lab](zendesk/module-2.9-reporting-analytics/README.md); the module remains in progress.
 
 ## How practical work is documented
 Each module records the objective, concepts, actual configuration, validation method, observed result, limitations and lessons learned. A designed workflow is not described as deployed unless it was actually configured and tested.
