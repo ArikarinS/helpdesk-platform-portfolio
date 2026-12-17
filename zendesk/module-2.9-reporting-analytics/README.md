@@ -32,9 +32,9 @@ These are the values visible at the time of the exercise, not a permanent operat
 
 ### Completion evidence
 - Report was renamed and saved in Zendesk Explore.
-- Configuration and output screenshots were recovered from the conversation as:
-  - `RA-01_Report-Builder-Configuration.png`
-  - `RA-02_Ticket-Volume-Results.png`
+- Both evidence screenshots are now committed in this module's `screenshots/` directory:
+  - [RA-01 — Report Builder Configuration](screenshots/RA-01_Report-Builder-Configuration.png)
+  - [RA-02 — Ticket Volume Results](screenshots/RA-02_Ticket-Volume-Results.png)
 
 ### Learning notes
 - A metric defines what is measured; a row attribute groups the result.
