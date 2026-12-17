@@ -1,14 +1,14 @@
 # Module 2.10 — Help Center & Knowledge Management
 
-**Status:** In progress  
+**Status:** In progress — lessons completed through 2.10.7  
 **Platform:** Zendesk Help Center / Knowledge Base  
 **Project area:** `zendesk/module-2.10-knowledge-management/`
 
 ## Objective
 
-Build and document a customer-facing crypto-wallet knowledge base, including its information architecture and a first help article. The exercise also explores article-level HTML customisation to improve the customer reading experience.
+Build and maintain a customer-facing crypto-wallet knowledge base, including its information architecture, article authoring, content formatting, visibility, discoverability and maintenance practices.
 
-## Work completed so far
+## Work completed
 
 ### 1. Knowledge base information architecture
 
@@ -21,68 +21,99 @@ Created the category **Crypto Wallet Support** with four sections:
 
 All four sections were created under the category, with language set to English (US). Article ordering and subsection ordering were set to **Manually**.
 
-### 2. First knowledge base article — draft in progress
+### 2. Customer-facing article
 
 - **Title:** How to Create a New Crypto Wallet
 - **Category:** Crypto Wallet Support
 - **Section:** Wallet Setup & Recovery
 - **Author shown in editor:** Sameeya Ranjan
-- **Visibility selected:** Everyone
-- **Management permissions selected:** Administrators
+- **Visibility:** Everyone
+- **Management permissions:** Administrators
+- **Publication:** User confirmed publication; the public Help Center article was opened and verified as accessible.
 
-The article content covers an introduction, preparation, wallet installation, wallet creation, recovery-phrase safety, wallet verification, common mistakes, FAQs and further help.
+The article covers preparation, wallet installation and creation, recovery-phrase safety, wallet verification, common mistakes, FAQs and further help.
 
-**Security principle included:** Support staff must never ask customers to disclose recovery phrases, private keys or passwords.
+**Security principle:** Support staff must never ask customers to disclose recovery phrases/seed phrases, private keys or passwords.
 
 ### 3. HTML-based FAQ interaction
 
-An HTML `<details>` / `<summary>` pattern was added through the article editor's HTML mode to make FAQ answers expandable and collapsible. The preview showed the FAQ controls rendering and an answer expanding.
+An HTML `<details>` / `<summary>` pattern was added through the article editor's HTML mode. The preview rendered three expandable FAQ questions; expansion/collapse behaviour was tested.
 
 This demonstrates article-content customisation using HTML. It should not be described as full Zendesk theme development.
 
-## Current status and next actions
+### 4. Formatting and semantic structure
 
-- [x] Create the knowledge base category and four sections.
-- [x] Prepare the first article content.
-- [x] Add expandable FAQ markup and confirm it renders in preview.
-- [ ] Confirm all FAQ items expand and collapse correctly.
-- [ ] Save the article as a draft and confirm the saved state.
-- [ ] Review article labels/tags, comments, promotion and attachments settings.
-- [ ] Review the complete article preview and capture final evidence.
-- [ ] Publish only after the review and explicit confirmation.
-- [ ] Continue the remaining Module 2.10 lessons and assessment.
+The article was reviewed for heading hierarchy and readable structure:
+- Main content headings use H2; subordinate wallet-creation guidance uses H3.
+- Preparation and recovery-phrase checklists use semantic unordered lists.
+- The wallet creation procedure uses an ordered list.
+- FAQ entries retain the expandable `<details>` / `<summary>` structure.
+- The preview was checked for spacing, hierarchy, lists, warning content and the closing help section.
 
-The article is **not recorded as published**. Its final saved state still needs confirmation.
+### 5. Article permissions and visibility
+
+The article is configured for **Everyone** visibility while management permissions are restricted to **Administrators**. The public Help Center view was opened successfully. These are separate controls: public readers can access the article while article management remains restricted.
+
+### 6. Search and discoverability
+
+The published Help Center was tested using:
+- The exact article title: `How to Create a New Crypto Wallet`
+- The keyword: `recovery phrase`
+
+Both searches returned the intended article.
+
+### 7. Maintenance and feedback
+
+The article's **Turn on comments** setting was inspected and confirmed **enabled**. The maintenance exercise established a review routine:
+- Monitor reader comments for unresolved questions, corrections and reports of outdated guidance.
+- Recheck wallet setup instructions when the relevant product workflow changes.
+- Preserve security warnings and never introduce requests for recovery phrases, private keys or passwords.
+- Update and republish content after review when changes are needed.
+- Retest title and keyword search after substantive edits.
+
+Comments remain enabled; no change to the setting was made.
+
+## Lesson progress
+
+| Lesson | Topic / exercise | Status |
+|---|---|---|
+| 2.10.1 | Knowledge Management assessment | Completed |
+| 2.10.2 | Knowledge Base structure | Completed |
+| 2.10.3 | Create first customer-facing article | Completed |
+| 2.10.4 | Formatting and troubleshooting | Completed |
+| 2.10.5 | Article permissions and visibility | Completed |
+| 2.10.6 | Search, discoverability and organisation | Completed |
+| 2.10.7 | Knowledge Base maintenance | Completed |
+
+The exact title and scope of any remaining 2.10 lesson(s) have not yet been recorded here. Do not infer the remaining curriculum from this progress table.
 
 ## Evidence
 
-Upload screenshots and recordings to the `screenshots/` folder in this directory.
+Evidence is stored in the `screenshots/` and `recordings/` folders.
 
-Suggested filenames:
+Relevant evidence includes:
+- `KM-01_Article-Editor-Walkthrough.mov` — editor walkthrough recording in `recordings/`.
+- `KM-02_Article-Editor-and-Settings.png` — article editor and settings.
+- `KM-03_Published-Article-Help-Center.png` — public Help Center article view.
+- `KM-04_HTML-Collapsible-FAQ-Preview.png` — expandable FAQ preview.
+- `KM-05_Article-Editor-Content-Layout.png` and `KM-06_Article-Editor-FAQ-and-Content.png` — content and layout review.
+- `KM-07_Knowledge-Base-Category-and-Sections.png` — category and section structure.
+- `KM-08_Saved-Draft-State.png` — earlier saved-state evidence; it represents the state at the time captured, not the final publication state.
+- `KM-09_Article-Final-Saved-State.png` — final saved article state.
+- `KM-10_FAQ-and-Need-More-Help.png` — FAQ and closing help section.
 
-| Filename | Evidence |
-|---|---|
-| `KM-01_Article-Editor-Walkthrough.mov` | Screen recording of the article editor |
-| `KM-02_Article-Editor-and-Settings.png` | Main editor and right-side settings |
-| `KM-03_Article-Preview.png` | Article preview (do not label as published unless it is published) |
-| `KM-04_HTML-Collapsible-FAQ-Preview.png` | Expandable FAQ rendering |
-| `KM-05_Knowledge-Base-Category-and-Sections.png` | Category and four-section structure |
+The public Help Center view and the editor's saved state are distinct evidence points. Do not treat a saved-state screenshot alone as proof of publication. Search testing and comment-setting verification were completed as practical checks; no additional screenshot was required for those exercises.
 
-Use only filenames that match the actual evidence captured. Do not imply publication or functionality that has not been verified.
-
-## Detailed findings
-
-See [findings.md](findings.md) for the configuration record, observations, security considerations and outstanding verification.
-
-## Learning outcomes to demonstrate
+## Learning outcomes demonstrated
 
 - Organising a customer-facing knowledge base with categories and sections.
-- Structuring support content for discoverability and self-service.
-- Writing clear wallet setup and recovery guidance.
-- Applying basic HTML content customisation in a Help Center article.
-- Recognising security-sensitive information that support teams must never request.
-- Validating article visibility and publication state before release.
+- Writing and formatting self-service wallet guidance.
+- Applying basic HTML customisation to article content.
+- Configuring public article visibility with restricted management permissions.
+- Testing Help Center search using an exact title and a relevant keyword.
+- Identifying a feedback channel and defining a maintenance review routine.
+- Preserving security-sensitive guidance in non-custodial wallet support content.
 
 ## Scope and evidence standard
 
-This is a practical learning project in a Zendesk environment. Document only configurations actually made and results actually observed. Distinguish between configured, previewed, saved, tested and published states.
+This is a practical learning project in a Zendesk environment. Document only configurations actually made and results actually observed. Distinguish between configured, previewed, saved, tested and published states. This work demonstrates article authoring and knowledge-base administration exercises, not full theme engineering or production deployment.
