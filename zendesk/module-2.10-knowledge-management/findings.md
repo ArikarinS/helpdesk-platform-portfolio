@@ -1,6 +1,6 @@
 # Module 2.10 — Configuration Findings
 
-**Record status:** Working notes; update as the remaining lessons are completed.
+**Record status:** Lessons 2.10.1–2.10.7 completed; Module 2.10 remains in progress pending confirmation of any remaining curriculum lesson(s).
 
 ## 1. Knowledge base structure
 
@@ -12,7 +12,7 @@
 | Section 3 | Security & Scam Prevention | Created under the category |
 | Section 4 | Troubleshooting & Technical Issues | Created under the category |
 
-Shared settings observed:
+Shared settings:
 - Language: English (US)
 - Article ordering: Manually
 - Subsection ordering: Manually
@@ -27,25 +27,20 @@ Shared settings observed:
 | Author | Sameeya Ranjan |
 | Visible to | Everyone |
 | Management permissions | Administrators |
+| Comments | Enabled |
 
-The article editor included a title field, body/content editor, formatting toolbar, HTML editing option, Preview and Save controls. The right-side settings panel included management permissions, section, author, visibility, content tags, labels, comments, promotion and attached media.
+The article is publicly accessible in the Help Center. The user confirmed it was published, and the public article view was opened successfully.
 
-The content was entered in multiple plain-text portions because pasting the rich-formatted draft did not retain formatting reliably.
+## 3. Article content and security requirements
 
-## 3. Article content coverage
-
-The draft content was structured around:
-- Introduction
-- Before you begin
-- Installing a wallet
-- Creating a new wallet
+The article covers:
+- Introduction and preparation
+- Wallet installation and creation
 - Recovery phrase safety
-- Verifying the wallet
+- Wallet verification
 - Common mistakes
 - Frequently asked questions
 - Further help
-
-### Security requirement
 
 The guidance explicitly reinforces that support agents must never request a customer's:
 - Recovery phrase / seed phrase
@@ -58,48 +53,76 @@ This is a core security and customer-protection requirement for non-custodial wa
 
 An expandable FAQ pattern using HTML `<details>` and `<summary>` elements was inserted through the editor's HTML mode.
 
-**Observed result:** The article preview rendered three FAQ questions with expandable controls. A screenshot showed the third item expanded with its answer visible.
+**Observed result:** The preview rendered three FAQ questions with expandable controls. Expansion/collapse behaviour was tested.
 
 **What this demonstrates:** Basic HTML-based customisation of knowledge-base article content to make long help content easier to scan.
 
 **What this does not demonstrate:** Full Help Center theme development, custom CSS deployment or a complete branded theme implementation.
 
-Outstanding check: test each FAQ item in the current editor/preview and confirm the saved article retains the interaction.
+## 5. Formatting and semantic structure
 
-## 5. Current state — do not overstate
+The article was reviewed and refined:
+- Heading hierarchy was normalised, using H2 for main content sections and H3 for subordinate guidance.
+- The pre-creation checklist and recovery phrase safety checklist were converted to semantic unordered lists.
+- The wallet creation steps use an ordered list.
+- FAQ entries retain their expandable HTML structure.
+- The preview was checked for heading hierarchy, spacing, lists, warning content, FAQ presentation and the closing help section.
 
-The article has been configured and previewed. The current project record does not yet confirm that the article was saved as a draft or published. Treat publication as **not completed / not verified** until the editor confirms otherwise.
+## 6. Permissions and publication
 
-Before publication:
-1. Confirm all FAQ toggles work.
-2. Save as draft.
-3. Reopen or refresh the draft to confirm persistence.
-4. Review labels/content tags, comments, promotion and attached media settings.
-5. Preview the full article and check formatting and links.
-6. Capture evidence.
-7. Publish only after an explicit review decision.
+The article visibility is set to **Everyone** and management permissions are set to **Administrators**. These controls serve different purposes: the article is readable by public Help Center visitors, while management access is restricted.
 
-## 6. Evidence checklist
+The public Help Center article was opened successfully. An earlier saved-draft screenshot is historical evidence of the state at that time and should not be confused with the later published state.
 
-Place evidence in `screenshots/`.
+## 7. Search and discoverability checks
 
-- [ ] Article editor walkthrough recording
-- [ ] Article editor with right-side settings
-- [ ] Category and section structure
-- [ ] Article preview
-- [ ] Expandable FAQ preview
-- [ ] Saved draft state (once confirmed)
-- [ ] Published Help Center article (only if later published)
+The public Help Center search was tested with:
+1. Exact title: `How to Create a New Crypto Wallet`
+2. Keyword: `recovery phrase`
 
-## 7. Lessons and observations
+Both searches returned the intended article.
+
+## 8. Maintenance and feedback exercise
+
+The article's **Turn on comments** setting was inspected and confirmed **enabled**.
+
+Maintenance routine defined in the exercise:
+- Review reader comments for unanswered questions, corrections and reports of outdated instructions.
+- Recheck wallet setup instructions when product workflows change.
+- Preserve recovery-phrase, private-key and password safety warnings.
+- Update and republish reviewed content when necessary.
+- Retest search discoverability after substantive content changes.
+
+Comments were left enabled; no configuration change was made during this exercise.
+
+## 9. Evidence record
+
+Evidence files are in the repository's `screenshots/` and `recordings/` folders.
+
+- `KM-01_Article-Editor-Walkthrough.mov` — editor walkthrough recording.
+- `KM-02_Article-Editor-and-Settings.png` — editor and settings.
+- `KM-03_Published-Article-Help-Center.png` — public Help Center article view.
+- `KM-04_HTML-Collapsible-FAQ-Preview.png` — expandable FAQ preview.
+- `KM-05_Article-Editor-Content-Layout.png` — article content layout.
+- `KM-06_Article-Editor-FAQ-and-Content.png` — FAQ and content view.
+- `KM-07_Knowledge-Base-Category-and-Sections.png` — category and section structure.
+- `KM-08_Saved-Draft-State.png` — earlier saved-state capture, not evidence of final publication.
+- `KM-09_Article-Final-Saved-State.png` — final saved article state.
+- `KM-10_FAQ-and-Need-More-Help.png` — FAQ and closing help section.
+
+Search testing and comment-setting verification were completed without requiring additional screenshots.
+
+## 10. Lessons and limitations
 
 - Information architecture should mirror the types of customer problems agents need to solve.
-- A clear category and focused sections make support content easier to browse.
+- Clear categories and focused sections make support content easier to browse.
 - Recovery-phrase and private-key safety must be explicit in wallet documentation.
 - HTML can add simple interactive elements inside article content when the editor supports it.
-- Previewing is not the same as saving, and saving a draft is not the same as publishing.
+- Previewing, saving and publishing are distinct states and should be documented separately.
+- Public visibility does not mean public edit permissions.
+- Reader comments can provide feedback but require periodic review and maintenance.
 - Portfolio claims should match the actual scope: article authoring and HTML content customisation, not full theme engineering.
 
-## 8. Remaining Module 2.10 work
+## 11. Remaining work
 
-Continue the guided curriculum from the current article-authoring lesson. Record each subsequent exercise, configuration, validation result and limitation here or in a separate lesson note as appropriate.
+Lessons 2.10.1 through 2.10.7 are recorded as completed. The exact title and requirements of any remaining lesson(s) in Module 2.10 have not yet been captured. Continue only after checking the actual curriculum; do not invent lesson titles or assessment requirements.
