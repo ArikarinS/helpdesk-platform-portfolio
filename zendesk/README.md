@@ -14,8 +14,8 @@ This directory documents the guided Zendesk learning and practical support-opera
 | 2.6 | Macros and Canned Responses | Assessment 4/4; practical configuration partially completed because some response/security options were unavailable |
 | 2.7 | Triggers and Automations | Assessment 4/4; trigger design and exploration completed; designed trigger was not activated/deployed |
 | 2.8 | SLA Management | Completed; custom policy configured and successfully validated on a new test ticket |
-| [2.9](module-2.9-reporting-analytics/README.md) | Reporting and Analytics | In progress; ticket-status table and ticket-volume line trend both saved and documented |
-| 2.10 | Help Center and Knowledge Base | Completed; lessons 2.10.1–2.10.7 and final consolidation assessment 4/4; public article, permissions, search and maintenance documented |
+| [2.9](module-2.9-reporting-analytics/README.md) | Reporting and Analytics | Four practical reports completed, run, saved and documented |
+| [2.10](module-2.10-knowledge-management/README.md) | Help Center and Knowledge Base | Completed; lessons 2.10.1–2.10.7 and final consolidation assessment 4/4; public article, permissions, search and maintenance documented |
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
@@ -43,30 +43,27 @@ This distinction is intentional. Missing quiz content is not recreated as if it 
 - [2.9 — Reporting and Analytics](module-2.9-reporting-analytics/README.md)
 - [2.10 — Help Center and Knowledge Management](module-2.10-knowledge-management/README.md)
 
-## Module 2.9 — Reporting and Analytics (in progress)
+## Module 2.9 — Reporting and Analytics
 
-Two practical reports created and saved in Zendesk Explore:
+Four practical reports were created, run and saved in Zendesk Explore using the Support: Tickets [default] dataset:
 
-- **Report:** `Ticket Volume by Status – Last 30 Days`
-- **Dataset:** Support: Tickets [default]
-- **Metric:** Tickets — Count
-- **Rows:** Ticket status
-- **Filter:** Ticket created — Last 30 days
-- **Observed result at validation:** Open — 2; Pending — 2; total — 4 tickets.
-- **Validation:** Ran the report and confirmed the table output. The report was renamed and saved.
-- **Evidence:** Two screenshots have been recovered and renamed. They are intended for the module's `screenshots/` directory; commit them before treating the repository evidence upload as complete.
+1. **Ticket Volume by Status – Last 30 Days**
+   - Metric: Tickets — Count; Rows: Ticket status; Filter: Ticket created — Last 30 days.
+   - Observed result: Open — 2; Pending — 2; total — 4.
 
-Second report:
-- **Report:** `Ticket Volume by Date – Last 30 Days`
-- **Dataset:** Support: Tickets [default]
-- **Metric:** Tickets — Count
-- **Trend by:** Ticket created — Date
-- **Filter:** Ticket created — Last 30 days
-- **Visualization:** Line chart
-- **Observed output:** 2 tickets on 2026-12-06 and 2 on 2026-12-14; the line was flat at 2.
-- **Validation:** Ran and saved the report in Zendesk Explore.
+2. **Ticket Volume by Date – Last 30 Days**
+   - Metric: Tickets — Count; Trend by: Ticket created — Date; Filter: Ticket created — Last 30 days; Line chart.
+   - Observed result: 2 tickets on 2026-12-06 and 2 on 2026-12-14.
 
-The small trial dataset limits interpretation. These exercises demonstrate report construction, not production KPI performance. This is not completion of the full Module 2.9 curriculum.
+3. **Tickets by Assignee – Last 30 Days**
+   - Metric: Tickets — Count; Rows: Assignee name; Filter: Ticket created — Last 30 days.
+   - Observed result: Sameeya Ranjan — 4 tickets.
+
+4. **Tickets by Group – Last 30 Days**
+   - Metric: Tickets — Count; Rows: Ticket group; Filter: Ticket created — Last 30 days.
+   - Observed result: Support — 4 tickets.
+
+The small trial dataset limits interpretation. These exercises demonstrate report construction and configuration, not production KPI performance. Full exercise details are in the [Module 2.9 README](module-2.9-reporting-analytics/README.md) and [practical findings](module-2.9-reporting-analytics/findings.md).
 
 ## Documentation standard
 
