@@ -15,7 +15,7 @@ This directory documents the guided Zendesk learning and practical support-opera
 | 2.7 | Triggers and Automations | Assessment 4/4; trigger design and exploration completed; designed trigger was not activated/deployed |
 | 2.8 | SLA Management | Completed; custom policy configured and successfully validated on a new test ticket |
 | 2.9 | Reporting and Analytics | Deferred; Zendesk Explore is now available, scheduled after Module 2.10 |
-| 2.10 | Help Center and Knowledge Base | In progress; lessons 2.10.1–2.10.7 completed; public article, permissions, search and maintenance exercises documented |
+| 2.10 | Help Center and Knowledge Base | Completed; lessons 2.10.1–2.10.7 and final consolidation assessment 4/4; public article, permissions, search and maintenance documented |
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
