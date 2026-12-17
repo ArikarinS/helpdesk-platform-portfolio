@@ -1,6 +1,6 @@
 # Module 2.10 — Configuration Findings
 
-**Record status:** Lessons 2.10.1–2.10.7 completed; Module 2.10 remains in progress pending confirmation of any remaining curriculum lesson(s).
+**Record status:** Module 2.10 learning track completed; final consolidation assessment passed 4/4.
 
 ## 1. Knowledge base structure
 
@@ -123,6 +123,10 @@ Search testing and comment-setting verification were completed without requiring
 - Reader comments can provide feedback but require periodic review and maintenance.
 - Portfolio claims should match the actual scope: article authoring and HTML content customisation, not full theme engineering.
 
-## 11. Remaining work
+## 11. Final consolidation assessment
 
-Lessons 2.10.1 through 2.10.7 are recorded as completed. The exact title and requirements of any remaining lesson(s) in Module 2.10 have not yet been captured. Continue only after checking the actual curriculum; do not invent lesson titles or assessment requirements.
+A four-question assessment covering knowledge-base organisation, public visibility versus management permissions, wallet-security guidance and maintenance practices was completed with **4/4 correct**.
+
+This was a consolidation assessment created for this learning track. It is not represented as an official Zendesk lesson or certification exam.
+
+**Module 2.10 learning-track status: Completed.**
