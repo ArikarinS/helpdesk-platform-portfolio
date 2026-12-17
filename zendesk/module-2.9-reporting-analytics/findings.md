@@ -26,7 +26,6 @@ The report was executed, displayed the expected status breakdown, renamed and sa
 ### Interpretation and limitations
 The output is a point-in-time sample from the trial account. It demonstrates basic metric, attribute and filter configuration. It should not be presented as a production support KPI or as evidence of long-term service performance.
 
-
 ## Exercise 2: Ticket Volume by Date
 
 **Report:** Ticket Volume by Date – Last 30 Days  
@@ -46,3 +45,23 @@ The line chart was run and saved in Zendesk Explore.
 
 ### Interpretation and limitations
 The trial dataset contains very few visible records. This exercise validates date-based trend configuration, not a statistically useful trend or operational KPI.
+
+## Exercise 3: Tickets by Assignee
+
+**Report:** Tickets by Assignee – Last 30 Days  
+**Dataset:** Support: Tickets [default]
+
+### Configuration
+- Metric: Tickets — Count
+- Rows: Assignee name
+- Filter: Ticket created — Last 30 days
+- Visualization: Table
+
+### Observed output
+- Sameeya Ranjan: 4 tickets
+
+### Validation
+The report was renamed, run with the last-30-days creation-date filter, and saved in Zendesk Explore.
+
+### Interpretation and limitations
+This is a point-in-time result from the trial account. It demonstrates grouping ticket volume by assignee; it is not a measure of agent productivity, quality, or comparative performance.
