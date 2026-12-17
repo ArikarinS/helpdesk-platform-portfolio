@@ -14,7 +14,7 @@ This directory documents the guided Zendesk learning and practical support-opera
 | 2.6 | Macros and Canned Responses | Assessment 4/4; practical configuration partially completed because some response/security options were unavailable |
 | 2.7 | Triggers and Automations | Assessment 4/4; trigger design and exploration completed; designed trigger was not activated/deployed |
 | 2.8 | SLA Management | Completed; custom policy configured and successfully validated on a new test ticket |
-| 2.9 | Reporting and Analytics | In progress; Zendesk Explore available; first custom report saved (ticket volume by status, last 30 days) |
+| [2.9](module-2.9-reporting-analytics/README.md) | Reporting and Analytics | In progress; first custom ticket-status report saved and documented |
 | 2.10 | Help Center and Knowledge Base | Completed; lessons 2.10.1–2.10.7 and final consolidation assessment 4/4; public article, permissions, search and maintenance documented |
 | 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
@@ -40,6 +40,7 @@ This distinction is intentional. Missing quiz content is not recreated as if it 
 - [2.6 — Macros and Canned Responses](module-2.6-macros-canned-responses/README.md)
 - [2.7 — Triggers and Automations](module-2.7-triggers-automations/README.md)
 - [2.8 — SLA Management](module-2.8-sla-management/README.md)
+- [2.9 — Reporting and Analytics](module-2.9-reporting-analytics/README.md)
 - [2.10 — Help Center and Knowledge Management](module-2.10-knowledge-management/README.md)
 
 ## Module 2.9 — Reporting and Analytics (in progress)
@@ -53,7 +54,7 @@ First practical report created and saved in Zendesk Explore:
 - **Filter:** Ticket created — Last 30 days
 - **Observed result at validation:** Open — 2; Pending — 2; total — 4 tickets.
 - **Validation:** Ran the report and confirmed the table output. The report was renamed and saved.
-- **Evidence:** Screenshot optional; no separate GitHub evidence folder is required for this exercise.
+- **Evidence:** Two screenshots have been recovered and renamed. They are intended for the module's `screenshots/` directory; commit them before treating the repository evidence upload as complete.
 
 This is an initial reporting exercise, not completion of the full Module 2.9 curriculum.
 
