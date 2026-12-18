@@ -6,7 +6,7 @@
 
 [![Zendesk](https://img.shields.io/badge/Platform-Zendesk-17494D?style=flat-square)](https://www.zendesk.com/)
 ![Learning](https://img.shields.io/badge/Track-In%20Progress-2563EB?style=flat-square)
-![Modules](https://img.shields.io/badge/Modules-8%2F12-0F766E?style=flat-square)
+![Modules](https://img.shields.io/badge/Modules-10%2F12-0F766E?style=flat-square)
 ![Assessments](https://img.shields.io/badge/Assessments-5%20%7C%204%2F4-15803D?style=flat-square)
 
 **From ticket handling to support operations.**
