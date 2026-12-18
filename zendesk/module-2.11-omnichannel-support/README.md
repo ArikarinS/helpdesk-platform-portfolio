@@ -33,7 +33,7 @@ The channel was named **Crypto Wallet Support – Web Widget** and the Brand sel
 
 ## Validation still required
 
-The configuration was saved, but the resulting Messaging settings screen has not yet been reviewed in the project evidence. Before marking the module complete:
+The user supplied a business-hours screenshot and a short screen recording. The screenshot shows the selected **Crypto Support – India** schedule, Monday–Friday 9 AM–6 PM, Saturday and Sunday closed, and timezone **Chennai**. The recording shows the green **Changes saved** notification after saving. This verifies that the business-hours configuration was saved. The final Messaging settings screen shows the Wait time, Authentication and Installation sections collapsed, so their individual settings still require visual confirmation. Before marking the module complete:
 
 1. Review the post-save Messaging settings screen.
 2. Confirm that the selected settings persisted.
@@ -43,11 +43,11 @@ The configuration was saved, but the resulting Messaging settings screen has not
 
 Recommended screenshots:
 
-- `M211-01_Business-Hours.png` — weekday schedule showing 9:00 AM–6:00 PM IST.
-- `M211-02_Messaging-Widget-Settings.png` — saved Messaging configuration showing queue information, authentication and installation settings where visible.
+- `M211-01_Business-Hours.png` — weekday schedule showing 9:00 AM–6:00 PM IST. User-provided screenshot reviewed; repository upload is still pending.
+- `M211-02_Messaging-Widget-Settings.png` — saved Messaging configuration showing queue information, authentication and installation settings where visible. The supplied recording shows the saved-state notification, but these sections are collapsed and their individual values are not yet verified.
 
 Screenshots should exclude unnecessary account details and any customer or sensitive information. Do not claim that an external website installation was tested.
 
 ## Current outcome
 
-The user has saved the configuration. Module 2.11 remains in progress until the post-save settings are reviewed and the evidence is captured. No external website installation is part of this exercise.
+The user has saved the configuration, and the business-hours schedule is verified from the screenshot and the recording's saved-state notification. Module 2.11 remains in progress until the queue, authentication and installation values are visually confirmed and evidence is added to the repository. No external website installation is part of this exercise.
