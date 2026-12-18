@@ -1,6 +1,6 @@
 # Module 2.7 — Triggers and Automations
 
-**Status:** Learning and practical exploration completed; assessment 4/4. Trigger design was not activated or deployed.
+**Status:** Module completed; assessment passed 4/4. Trigger design and exploration were completed as learning exercises; the designed trigger was not activated or deployed.
 
 ## Objective
 Understand how Zendesk business rules can respond to ticket conditions and automate routing or ticket updates.
