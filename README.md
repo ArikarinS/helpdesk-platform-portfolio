@@ -32,7 +32,7 @@ Demonstrate applied understanding of helpdesk operations and support-platform ad
 
 ## Zendesk curriculum roadmap
 
-Nine modules (2.1–2.8 and 2.10) are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test; Module 2.10 has a published knowledge-base article and a 4/4 consolidation assessment.
+Ten modules (2.1–2.10) are completed learning milestones, with practical completion varying by module. Module 2.8 has a completed configuration and successful policy-application test; Module 2.10 has a published knowledge-base article and a 4/4 consolidation assessment.
 
 | Module | Topic | Status |
 |---|---|---|
@@ -41,12 +41,12 @@ Nine modules (2.1–2.8 and 2.10) are completed learning milestones, with practi
 | [2.3](zendesk/module-2.3-ticket-management/README.md) | Managing Zendesk Tickets | Completed; practical exercise and assessment 4/4 |
 | [2.4](zendesk/module-2.4-assignment-groups/README.md) | Agent Assignment & Group Management | Completed; practical exercise and assessment 4/4 |
 | [2.5](zendesk/module-2.5-views-ticket-queues/README.md) | Views and Ticket Queues | Completed; practical exercise and assessment 4/4 |
-| [2.6](zendesk/module-2.6-macros-canned-responses/README.md) | Macros and Canned Responses | Learning and assessment completed (4/4); practical configuration partially completed |
-| [2.7](zendesk/module-2.7-triggers-automations/README.md) | Triggers and Automations | Completed; assessment 4/4; trigger exercise designed and explored, not deployed |
+| [2.6](zendesk/module-2.6-macros-canned-responses/README.md) | Macros and Canned Responses | Module completed; assessment 4/4; practical scope and limitations documented |
+| [2.7](zendesk/module-2.7-triggers-automations/README.md) | Triggers and Automations | Module completed; assessment 4/4; trigger design documented as an exercise, not deployed |
 | [2.8](zendesk/module-2.8-sla-management/README.md) | SLA Management | Completed; custom policy configured and validated on a new test ticket |
-| [2.9](zendesk/module-2.9-reporting-analytics/README.md) | Reporting and Analytics | In progress; first custom ticket-status report documented |
+| [2.9](zendesk/module-2.9-reporting-analytics/README.md) | Reporting and Analytics | Completed; four practical reports created, run, saved and documented |
 | [2.10](zendesk/module-2.10-knowledge-management/README.md) | Help Center and Knowledge Base | Completed; final consolidation assessment 4/4 |
-| 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
+| [2.11](zendesk/module-2.11-omnichannel-support/README.md) | Omnichannel Support and Agent Workspace | In progress; Messaging Web Widget configuration saved, post-save verification pending |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
 ## Assessment record
@@ -103,7 +103,7 @@ Each module records the objective, concepts, actual configuration, validation me
 - Training exercises do not imply production deployment, vendor certification or paid professional accreditation.
 
 ## Current milestone
-**Latest completed learning milestone — Zendesk Module 2.10:** Built a public crypto-wallet knowledge base with article permissions, HTML-based expandable FAQs, search validation and a maintenance routine. Final consolidation assessment: **4/4**. Module 2.9 reporting practice is now underway.
+**Latest completed learning milestone — Zendesk Module 2.10:** Built a public crypto-wallet knowledge base with article permissions, HTML-based expandable FAQs, search validation and a maintenance routine. Final consolidation assessment: **4/4**. Module 2.11 Messaging Web Widget configuration is underway.
 
 ## Next steps
-Continue Module 2.9 — Reporting and Analytics, then proceed to omnichannel support and the final administration and QA assessment.
+Complete post-save verification and evidence capture for Module 2.11, then proceed to Module 2.12 — Administration, QA and Final Assessment.
