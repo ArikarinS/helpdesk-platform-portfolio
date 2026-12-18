@@ -33,7 +33,7 @@ The channel was named **Crypto Wallet Support – Web Widget** and the Brand sel
 
 ## Validation still required
 
-The user supplied a business-hours screenshot and a short screen recording. The screenshot shows the selected **Crypto Support – India** schedule, Monday–Friday 9 AM–6 PM, Saturday and Sunday closed, and timezone **Chennai**. The recording shows the green **Changes saved** notification after saving. This verifies that the business-hours configuration was saved. The final Messaging settings screen shows the Wait time, Authentication and Installation sections collapsed, so their individual settings still require visual confirmation. Before marking the module complete:
+The user supplied a business-hours screenshot and a short screen recording. The screenshot shows the selected **Crypto Support – India** schedule, Monday–Friday 9 AM–6 PM, Saturday and Sunday closed, and timezone **Chennai**. The recording shows the green **Changes saved** notification after saving. This verifies that the business-hours configuration was saved. The user subsequently supplied three screenshots showing the expanded Wait time, Authentication and Installation sections. These confirm that **Show estimated wait time** and **Show queue position** are enabled; **Automatically embed Web Widget in your help center** and **Turn on help center authentication** are enabled; and the external domain allowlist restriction is disabled. The Authentication panel also shows **Remember history** selected for unauthenticated customers. Before marking the module complete:
 
 1. Review the post-save Messaging settings screen.
 2. Confirm that the selected settings persisted.
@@ -41,13 +41,15 @@ The user supplied a business-hours screenshot and a short screen recording. The 
 
 ## Evidence plan
 
-Recommended screenshots:
+Recommended evidence set (reviewed from user uploads):
 
-- `M211-01_Business-Hours.png` — weekday schedule showing 9:00 AM–6:00 PM IST. User-provided screenshot reviewed; repository upload is still pending.
-- `M211-02_Messaging-Widget-Settings.png` — saved Messaging configuration showing queue information, authentication and installation settings where visible. The supplied recording shows the saved-state notification, but these sections are collapsed and their individual values are not yet verified.
+- `M211-01_Business-Hours.png` — weekday schedule showing 9:00 AM–6:00 PM IST, weekends closed, timezone Chennai.
+- `M211-02_Wait-Time-Settings.png` — estimated wait time and queue position enabled.
+- `M211-03_Authentication-Settings.png` — Remember history selected for unauthenticated customers; Help Center authentication is confirmed in the Installation screenshot.
+- `M211-04_Installation-Settings.png` — automatic Help Center embedding and Help Center authentication enabled; domain allowlist restriction disabled.
 
-Screenshots should exclude unnecessary account details and any customer or sensitive information. Do not claim that an external website installation was tested.
+The screenshots have been reviewed in this conversation, but their binary image files have not yet been committed to GitHub. Screenshots should exclude unnecessary account details and any customer or sensitive information. Do not claim that an external website installation was tested.
 
 ## Current outcome
 
-The user has saved the configuration, and the business-hours schedule is verified from the screenshot and the recording's saved-state notification. Module 2.11 remains in progress until the queue, authentication and installation values are visually confirmed and evidence is added to the repository. No external website installation is part of this exercise.
+The user has saved the configuration. Business hours, wait-time options, Help Center authentication and automatic Help Center embedding have now been visually verified from the supplied screenshots. The external domain allowlist restriction is off. The screenshot evidence has been reviewed but not yet uploaded as binary files to GitHub. No external website installation is part of this exercise.
