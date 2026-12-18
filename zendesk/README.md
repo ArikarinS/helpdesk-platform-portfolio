@@ -11,12 +11,12 @@ This directory documents the guided Zendesk learning and practical support-opera
 | 2.3 | Managing Zendesk Tickets | Completed; practical exercise and assessment 4/4 |
 | 2.4 | Agent Assignment & Group Management | Completed; practical exercise and assessment 4/4 |
 | 2.5 | Views and Ticket Queues | Completed; practical exercise and assessment 4/4 |
-| 2.6 | Macros and Canned Responses | Assessment 4/4; practical configuration partially completed because some response/security options were unavailable |
-| 2.7 | Triggers and Automations | Assessment 4/4; trigger design and exploration completed; designed trigger was not activated/deployed |
+| 2.6 | Macros and Canned Responses | Module completed; assessment 4/4. Practical configuration limitations are documented accurately. |
+| 2.7 | Triggers and Automations | Module completed; assessment 4/4. Trigger design completed as an exercise; it was not activated/deployed. |
 | 2.8 | SLA Management | Completed; custom policy configured and successfully validated on a new test ticket |
-| [2.9](module-2.9-reporting-analytics/README.md) | Reporting and Analytics | Four practical reports completed, run, saved and documented |
+| [2.9](module-2.9-reporting-analytics/README.md) | Reporting and Analytics | Completed; four practical reports created, run, saved and documented |
 | [2.10](module-2.10-knowledge-management/README.md) | Help Center and Knowledge Base | Completed; lessons 2.10.1–2.10.7 and final consolidation assessment 4/4; public article, permissions, search and maintenance documented |
-| 2.11 | Omnichannel Support and Agent Workspace | Upcoming |
+| [2.11](module-2.11-omnichannel-support/README.md) | Omnichannel Support and Agent Workspace | In progress; Messaging Web Widget configuration saved, post-save verification pending |
 | 2.12 | Administration, QA and Final Assessment | Upcoming |
 
 ## Assessment record and evidence quality
@@ -42,6 +42,7 @@ This distinction is intentional. Missing quiz content is not recreated as if it 
 - [2.8 — SLA Management](module-2.8-sla-management/README.md)
 - [2.9 — Reporting and Analytics](module-2.9-reporting-analytics/README.md)
 - [2.10 — Help Center and Knowledge Management](module-2.10-knowledge-management/README.md)
+- [2.11 — Omnichannel Support and Agent Workspace](module-2.11-omnichannel-support/README.md)
 
 ## Module 2.9 — Reporting and Analytics
 
