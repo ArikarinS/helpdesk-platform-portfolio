@@ -1,6 +1,6 @@
 # Module 2.6 — Macros and Canned Responses
 
-**Status:** Learning and assessment completed; practical configuration partially completed.
+**Status:** Module completed; assessment passed 4/4. Practical configuration scope and limitations are documented below.
 
 ## Objective
 Understand how macros and prepared responses can make common support actions more consistent and efficient.
